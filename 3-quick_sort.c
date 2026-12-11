@@ -12,8 +12,8 @@ void swap_array(int *array, size_t size, size_t i, size_t j)
 {
 	int temp;
 
-	/* Evite les echanges inutiles */
-	if (i == j)
+	/* Evite les echanges inutiles ou de valeurs identiques */
+	if (i == j || array[i] == array[j])
 		return;
 
 	/* Echange les deux elements */
